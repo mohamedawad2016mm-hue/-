@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دعوة زفاف محمد & هاجر</title>
+<meta name="description" content="دعوة زفاف محمد وهاجر - 9 سبتمبر 2026 - قاعة VIP">
+<style>
+:root{--gold:#c89a43;--cream:#f8f4ec;--dark:#090909}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#0b0b0b;color:#fff}
+.wrap{max-width:760px;margin:auto;min-height:100vh;background:linear-gradient(180deg,#0b0b0b,#17120b)}
+.hero{padding:18px 14px 8px;text-align:center}
+.badge{display:inline-block;border:1px solid var(--gold);color:#f3d79a;border-radius:999px;padding:7px 14px;font-size:13px}
+h1{font-size:clamp(34px,9vw,62px);margin:18px 0 6px;color:#e5b65d}
+.subtitle{color:#eee;font-size:17px}
+.design{width:100%;display:block;border-radius:18px;border:1px solid #5f461e;box-shadow:0 18px 50px #000;margin:18px 0}
+.card{margin:16px 14px;padding:20px;border:1px solid #6f5224;border-radius:18px;background:rgba(255,255,255,.04)}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.item{padding:15px 8px;border:1px solid #4f3a1d;border-radius:14px;text-align:center}
+.item b{display:block;color:#e7bd6d;margin-bottom:7px}
+.item span{font-size:15px}
+.buttons{display:grid;gap:10px;margin-top:16px}
+a.btn{display:block;text-align:center;text-decoration:none;padding:14px;border-radius:999px;border:1px solid var(--gold);color:#fff;background:linear-gradient(180deg,#3a2a12,#171008);font-weight:bold}
+a.btn.light{background:#f5eee2;color:#4a3518}
+.verse{line-height:2.05;font-size:18px;text-align:center;color:#f3ead9}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.count div{background:#f7f0e4;color:#4a3518;border-radius:12px;padding:10px 4px;text-align:center}
+.count strong{display:block;font-size:24px}
+.count small{font-size:12px}
+.note{text-align:center;color:#cdbb99;margin:18px 0}
+.footer{padding:25px 14px;text-align:center;color:#cdbb99;font-size:13px}
+@media(max-width:520px){.details{grid-template-columns:1fr}.count strong{font-size:20px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="hero">
+    <span class="badge">دعوة لحضور حفل زفاف</span>
+    <h1>محمد & هاجر</h1>
+    <div class="subtitle">يسعدنا ويشرفنا دعوتكم لمشاركتنا أجمل لحظات حياتنا</div>
+  </section>
+
+  <section class="card">
+    <img class="design" src="invitation-design.png" alt="دعوة زفاف محمد وهاجر">
+  </section>
+
+  <section class="card">
+    <div class="details">
+      <div class="item"><b>التاريخ</b><span>9 / 9 / 2026</span></div>
+      <div class="item"><b>الساعة</b><span>8:00 مساءً</span></div>
+      <div class="item"><b>المكان</b><span>قاعة VIP</span></div>
+    </div>
+    <div class="buttons">
+      <a class="btn" href="https://maps.app.goo.gl/X2BWK14y4ZwSHtaNA?g_st=ac" target="_blank" rel="noopener">📍 فتح موقع القاعة على الخريطة</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="verse">
+      <b>قال الله تعالى:</b><br>
+      ﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ﴾
+      <br><small>سورة الروم: 21</small>
+    </div>
+  </section>
+
+  <section class="card">
+    <div style="text-align:center;color:#e7bd6d;font-weight:bold">العد التنازلي للفرح</div>
+    <div class="count">
+      <div><strong id="days">0</strong><small>يوم</small></div>
+      <div><strong id="hours">0</strong><small>ساعة</small></div>
+      <div><strong id="mins">0</strong><small>دقيقة</small></div>
+      <div><strong id="secs">0</strong><small>ثانية</small></div>
+    </div>
+    <div class="buttons">
+      <a class="btn light" id="share" href="#">💬 مشاركة الدعوة عبر واتساب</a>
+    </div>
+  </section>
+
+  <div class="note">في انتظاركم لنشارككم فرحتنا ❤️</div>
+  <footer class="footer">محمد & هاجر • 9 سبتمبر 2026 • قاعة VIP</footer>
+</main>
+
+<script>
+const target = new Date("2026-09-09T20:00:00+03:00").getTime();
+function tick(){
+  let d = target-Date.now();
+  if(d<0)d=0;
+  document.getElementById("days").textContent=Math.floor(d/86400000);
+  document.getElementById("hours").textContent=Math.floor(d%86400000/3600000);
+  document.getElementById("mins").textContent=Math.floor(d%3600000/60000);
+  document.getElementById("secs").textContent=Math.floor(d%60000/1000);
+}
+tick(); setInterval(tick,1000);
+const msg = encodeURIComponent("دعوة زفاف محمد & هاجر ❤️\n9/9/2026 الساعة 8 مساءً\nقاعة VIP\n📍 https://maps.app.goo.gl/X2BWK14y4ZwSHtaNA?g_st=ac");
+document.getElementById("share").href="https://wa.me/?text="+msg;
+</script>
+</body>
+</html>
